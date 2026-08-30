@@ -1,0 +1,20 @@
+{
+  "name": "success-fairy-worldwide-website",
+  "version": "1.0.0",
+  "description": "Success Fairy Worldwide - Official Export Website",
+  "main": "index.html",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "build": "echo 'Static build ready'",
+    "serve": "python -m http.server 3000"
+  },
+  "keywords": [
+    "exports",
+    "packaging",
+    "dehydrated-foods",
+    "spices"
+  ],
+  "author": "Success Fairy Worldwide LLP",
+  "license": "ISC"
+}

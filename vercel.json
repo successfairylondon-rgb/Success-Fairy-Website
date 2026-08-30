@@ -1,5 +1,8 @@
 {
   "version": 2,
+  "outputDirectory": ".",
+  "buildCommand": null,
+  "framework": null,
   "cleanUrls": true,
   "headers": [
     {

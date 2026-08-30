@@ -6,7 +6,6 @@
   "scripts": {
     "dev": "node server.js",
     "start": "node server.js",
-    "build": "echo 'Static build ready'",
     "serve": "python -m http.server 3000"
   },
   "keywords": [
